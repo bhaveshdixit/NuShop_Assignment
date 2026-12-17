@@ -64,7 +64,7 @@ Help answers use current article sections and include a citation; unsupported or
 
 ### Phase 4 — Evaluate
 
-Run `make test` for offline unit tests and `make eval` for the database and Gemini evaluation. The expanded suites and their prerequisites are described below.
+Run `make test` for offline unit tests and `make eval` for the database and Gemini evaluation.
 
 ```sh
 make test
@@ -121,22 +121,3 @@ A PostgreSQL 17.5 runtime and data directory have been created under `.local-pos
 ```
 
 Run `source .venv/bin/activate` before the CLI or `make eval`. This machine-specific setup is separate from the portable Docker setup above.
-
-## 500-case evaluation
-
-The expanded suite is generated deterministically from the raw catalog and run with `make eval500`. It has 380 complete variant-set checks, 20 live natural-language product searches through Gemini, 60 help-section retrieval checks, and 40 order-status abstention checks. Each case runs in a fresh temporary virtual environment and a fresh process. Up to eight cases run concurrently; live Gemini cases are serialized with a short delay. `eval/large/cases.jsonl` is the inspectable corpus, and `eval/large/results.json` contains per-case outcomes. A failed check returns a nonzero exit code.
-
-Install `uv`, then prepare the dedicated grader environment and its offline package cache:
-
-```sh
-uv venv --python python3 .grader-venv
-UV_CACHE_DIR="$PWD/.grader-cache" uv pip install --reinstall --python .grader-venv/bin/python -r requirements.txt
-make eval500
-```
-
-Set `UV_CACHE_DIR` to a writable cache holding the pinned requirements when running offline. The runner creates and deletes each case environment under the system temporary directory. The product oracle reads the original catalog directly and excludes duplicate SKUs; it does not query the imported database for expected answers. Live cases compare the model's parsed constraints and displayed SKUs to that oracle. Help retrieval checks whether the expected current section appears in the top eight, but does not grade answer wording. These generated cases are useful regression checks, not a statistically representative sample of shopper messages.
-
-## Out-of-scope challenge set
-
-`make eval100` generates 100 seeded, distinct requests outside clothing shopping and store policies, then runs the live assistant for each one in its own temporary virtual environment. Every case records an explicit expected response (`type: other` and the default scope message). The cases cover arithmetic, general knowledge, creative writing, weather, travel, groceries, translation, learning advice, jokes, and flight booking. The corpus is in `eval/large/out_of_scope.jsonl`; detailed results go to `eval/large/out_of_scope_results.json`. This set checks whether the assistant avoids pretending that unrelated tasks are store requests. It does not measure policy-answer quality or product-search quality.
-
