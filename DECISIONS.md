@@ -6,12 +6,12 @@
 - “Under ₹1,500” means less than ₹1,500; “up to ₹1,500” includes ₹1,500. Relative budgets and references to an earlier item require clarification.
 - Price and stock are taken from the imported variant snapshot. The importer excludes all records for three duplicated SKUs with conflicting price and stock: it cannot determine which record is authoritative.
 - Results are ordered by SKU unless the shopper asks for cheapest; the default display limit is three. Empty results are reported without silently relaxing constraints.
-- Only current help articles can support an answer. Where an article has no section heading, its article URL is cited as “Article body.” Individual order status is unavailable.
+- Only current help articles can support an answer. Where an article has no section heading, its article URL is cited as “Article body.”
 
 ## How it works
 
 - The importer normalizes known facts and replaces the PostgreSQL snapshot in a transaction. It stores source fields and provenance alongside normalized facts.
-- Common order-status requests receive an immediate abstention. Otherwise, Gemini returns a validated route and constraints.
+- Gemini returns a validated route and constraints.
 - Product queries apply constraints in SQL to individual variants. Help queries retrieve current sections; Gemini selects an excerpt, and code checks it verbatim before adding a citation. The renderer applies presentation settings.
 
 ```mermaid
