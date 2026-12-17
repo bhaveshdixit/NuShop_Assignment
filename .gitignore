@@ -1,0 +1,14 @@
+.venv/
+.env
+__pycache__/
+*.py[cod]
+
+# Local development PostgreSQL runtime and data
+.local-postgres/
+
+.grader-venv/
+
+.grader-cache/
+
+# macOS metadata
+.DS_Store

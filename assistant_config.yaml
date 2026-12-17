@@ -1,0 +1,6 @@
+persona: warm_helpful
+language: en
+verbosity: detailed
+max_results: 3
+currency: INR
+show_reasoning: true

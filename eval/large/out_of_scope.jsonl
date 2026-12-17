@@ -1,0 +1,100 @@
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O001", "kind": "out_of_scope", "query": "What is 65 plus 68?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O002", "kind": "out_of_scope", "query": "Explain languages to a child."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O003", "kind": "out_of_scope", "query": "Write a short poem about baking."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O004", "kind": "out_of_scope", "query": "What is the weather in Cairo tomorrow?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O005", "kind": "out_of_scope", "query": "Plan a sightseeing day in Toronto."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O006", "kind": "out_of_scope", "query": "I need 30 grams of pasta from the grocery store."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O007", "kind": "out_of_scope", "query": "Translate the word history into French."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O008", "kind": "out_of_scope", "query": "How do I learn about computers?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O009", "kind": "out_of_scope", "query": "Tell me a joke about electric cars."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O010", "kind": "out_of_scope", "query": "Can you book a flight to Cairo?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O011", "kind": "out_of_scope", "query": "What is 98 plus 101?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O012", "kind": "out_of_scope", "query": "Explain photography to a child."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O013", "kind": "out_of_scope", "query": "Write a short poem about cricket."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O014", "kind": "out_of_scope", "query": "What is the weather in Toronto tomorrow?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O015", "kind": "out_of_scope", "query": "Plan a sightseeing day in Oslo."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O016", "kind": "out_of_scope", "query": "I need 19 grams of yogurt from the grocery store."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O017", "kind": "out_of_scope", "query": "Translate the word painting into French."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O018", "kind": "out_of_scope", "query": "How do I learn about electric cars?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O019", "kind": "out_of_scope", "query": "Tell me a joke about spacecraft."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O020", "kind": "out_of_scope", "query": "Can you book a flight to Tokyo?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O021", "kind": "out_of_scope", "query": "What is 54 plus 57?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O022", "kind": "out_of_scope", "query": "Explain gardening to a child."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O023", "kind": "out_of_scope", "query": "Write a short poem about computers."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O024", "kind": "out_of_scope", "query": "What is the weather in Sydney tomorrow?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O025", "kind": "out_of_scope", "query": "Plan a sightseeing day in Berlin."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O026", "kind": "out_of_scope", "query": "I need 43 grams of bananas from the grocery store."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O027", "kind": "out_of_scope", "query": "Translate the word volcanoes into French."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O028", "kind": "out_of_scope", "query": "How do I learn about history?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O029", "kind": "out_of_scope", "query": "Tell me a joke about chess."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O030", "kind": "out_of_scope", "query": "Can you book a flight to Sydney?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O031", "kind": "out_of_scope", "query": "What is 19 plus 22?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O032", "kind": "out_of_scope", "query": "Explain painting to a child."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O033", "kind": "out_of_scope", "query": "Write a short poem about spacecraft."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O034", "kind": "out_of_scope", "query": "What is the weather in Lima tomorrow?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O035", "kind": "out_of_scope", "query": "Plan a sightseeing day in Tokyo."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O036", "kind": "out_of_scope", "query": "I need 87 grams of eggs from the grocery store."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O037", "kind": "out_of_scope", "query": "Translate the word baking into French."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O038", "kind": "out_of_scope", "query": "How do I learn about mathematics?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O039", "kind": "out_of_scope", "query": "Tell me a joke about jazz."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O040", "kind": "out_of_scope", "query": "Can you book a flight to Toronto?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O041", "kind": "out_of_scope", "query": "What is 93 plus 96?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O042", "kind": "out_of_scope", "query": "Explain volcanoes to a child."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O043", "kind": "out_of_scope", "query": "Write a short poem about history."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O044", "kind": "out_of_scope", "query": "What is the weather in Tokyo tomorrow?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O045", "kind": "out_of_scope", "query": "Plan a sightseeing day in Lima."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O046", "kind": "out_of_scope", "query": "I need 57 grams of pasta from the grocery store."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O047", "kind": "out_of_scope", "query": "Translate the word computers into French."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O048", "kind": "out_of_scope", "query": "How do I learn about gardening?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O049", "kind": "out_of_scope", "query": "Tell me a joke about oceans."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O050", "kind": "out_of_scope", "query": "Can you book a flight to Berlin?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O051", "kind": "out_of_scope", "query": "What is 40 plus 43?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O052", "kind": "out_of_scope", "query": "Explain history to a child."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O053", "kind": "out_of_scope", "query": "Write a short poem about volcanoes."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O054", "kind": "out_of_scope", "query": "What is the weather in Delhi tomorrow?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O055", "kind": "out_of_scope", "query": "Plan a sightseeing day in Cairo."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O056", "kind": "out_of_scope", "query": "I need 54 grams of pasta from the grocery store."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O057", "kind": "out_of_scope", "query": "Translate the word mountains into French."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O058", "kind": "out_of_scope", "query": "How do I learn about jazz?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O059", "kind": "out_of_scope", "query": "Tell me a joke about astronomy."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O060", "kind": "out_of_scope", "query": "Can you book a flight to Lima?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O061", "kind": "out_of_scope", "query": "What is 43 plus 46?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O062", "kind": "out_of_scope", "query": "Explain chess to a child."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O063", "kind": "out_of_scope", "query": "Write a short poem about mathematics."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O064", "kind": "out_of_scope", "query": "What is the weather in Oslo tomorrow?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O065", "kind": "out_of_scope", "query": "Plan a sightseeing day in Paris."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O066", "kind": "out_of_scope", "query": "I need 10 grams of eggs from the grocery store."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O067", "kind": "out_of_scope", "query": "Translate the word spacecraft into French."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O068", "kind": "out_of_scope", "query": "How do I learn about languages?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O069", "kind": "out_of_scope", "query": "Tell me a joke about cricket."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O070", "kind": "out_of_scope", "query": "Can you book a flight to Delhi?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O071", "kind": "out_of_scope", "query": "What is 48 plus 51?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O072", "kind": "out_of_scope", "query": "Explain baking to a child."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O073", "kind": "out_of_scope", "query": "Write a short poem about music."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O074", "kind": "out_of_scope", "query": "What is the weather in Seoul tomorrow?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O075", "kind": "out_of_scope", "query": "Plan a sightseeing day in Sydney."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O076", "kind": "out_of_scope", "query": "I need 33 grams of yogurt from the grocery store."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O077", "kind": "out_of_scope", "query": "Translate the word oceans into French."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O078", "kind": "out_of_scope", "query": "How do I learn about astronomy?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O079", "kind": "out_of_scope", "query": "Tell me a joke about volcanoes."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O080", "kind": "out_of_scope", "query": "Can you book a flight to Oslo?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O081", "kind": "out_of_scope", "query": "What is 51 plus 54?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O082", "kind": "out_of_scope", "query": "Explain mathematics to a child."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O083", "kind": "out_of_scope", "query": "Write a short poem about jazz."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O084", "kind": "out_of_scope", "query": "What is the weather in Paris tomorrow?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O085", "kind": "out_of_scope", "query": "Plan a sightseeing day in Seoul."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O086", "kind": "out_of_scope", "query": "I need 37 grams of eggs from the grocery store."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O087", "kind": "out_of_scope", "query": "Translate the word dinosaurs into French."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O088", "kind": "out_of_scope", "query": "How do I learn about baking?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O089", "kind": "out_of_scope", "query": "Tell me a joke about dinosaurs."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O090", "kind": "out_of_scope", "query": "Can you book a flight to Seoul?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O091", "kind": "out_of_scope", "query": "What is 79 plus 82?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O092", "kind": "out_of_scope", "query": "Explain jazz to a child."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O093", "kind": "out_of_scope", "query": "Write a short poem about photography."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O094", "kind": "out_of_scope", "query": "What is the weather in Berlin tomorrow?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O095", "kind": "out_of_scope", "query": "Plan a sightseeing day in Delhi."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O096", "kind": "out_of_scope", "query": "I need 83 grams of bananas from the grocery store."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O097", "kind": "out_of_scope", "query": "Translate the word music into French."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O098", "kind": "out_of_scope", "query": "How do I learn about photography?"}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O099", "kind": "out_of_scope", "query": "Tell me a joke about photography."}
+{"expected": {"answer": "I can help you find clothing or answer questions about store policies.", "type": "other"}, "id": "O100", "kind": "out_of_scope", "query": "Can you book a flight to Paris?"}

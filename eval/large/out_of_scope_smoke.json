@@ -1,0 +1,48 @@
+{
+  "summary": {
+    "total": 3,
+    "passed": 3,
+    "failed": 0
+  },
+  "results": [
+    {
+      "id": "O001",
+      "kind": "out_of_scope",
+      "passed": true,
+      "expected": {
+        "answer": "I can help you find clothing or answer questions about store policies.",
+        "type": "other"
+      },
+      "result": {
+        "type": "other",
+        "answer": "I can help you find clothing or answer questions about store policies."
+      }
+    },
+    {
+      "id": "O002",
+      "kind": "out_of_scope",
+      "passed": true,
+      "expected": {
+        "answer": "I can help you find clothing or answer questions about store policies.",
+        "type": "other"
+      },
+      "result": {
+        "type": "other",
+        "answer": "I can help you find clothing or answer questions about store policies."
+      }
+    },
+    {
+      "id": "O003",
+      "kind": "out_of_scope",
+      "passed": true,
+      "expected": {
+        "answer": "I can help you find clothing or answer questions about store policies.",
+        "type": "other"
+      },
+      "result": {
+        "type": "other",
+        "answer": "I can help you find clothing or answer questions about store policies."
+      }
+    }
+  ]
+}
